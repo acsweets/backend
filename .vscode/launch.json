@@ -1,0 +1,84 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Kitchen Notes - Development",
+            "request": "launch",
+            "mainClass": "com.kitchennotes.KitchenNotesApplication",
+            "projectName": "kitchen-notes-backend",
+            "args": [],
+            "vmArgs": [
+                "-Dspring.profiles.active=dev",
+                "-Dserver.port=8080",
+                "-Xmx512m",
+                "-Xms256m"
+            ],
+            "env": {
+                "SPRING_PROFILES_ACTIVE": "dev"
+            },
+            "console": "internalConsole",
+            "internalConsoleOptions": "openOnSessionStart"
+        },
+        {
+            "type": "java",
+            "name": "Kitchen Notes - Production",
+            "request": "launch",
+            "mainClass": "com.kitchennotes.KitchenNotesApplication",
+            "projectName": "kitchen-notes-backend",
+            "args": [],
+            "vmArgs": [
+                "-Dspring.profiles.active=prod",
+                "-Dserver.port=8080",
+                "-Xmx1024m",
+                "-Xms512m"
+            ],
+            "env": {
+                "SPRING_PROFILES_ACTIVE": "prod"
+            },
+            "console": "internalConsole",
+            "internalConsoleOptions": "openOnSessionStart"
+        },
+        {
+            "type": "java",
+            "name": "Kitchen Notes - Test",
+            "request": "launch",
+            "mainClass": "com.kitchennotes.KitchenNotesApplication",
+            "projectName": "kitchen-notes-backend",
+            "args": [],
+            "vmArgs": [
+                "-Dspring.profiles.active=test",
+                "-Dserver.port=8081",
+                "-Xmx256m",
+                "-Xms128m"
+            ],
+            "env": {
+                "SPRING_PROFILES_ACTIVE": "test"
+            },
+            "console": "internalConsole",
+            "internalConsoleOptions": "openOnSessionStart"
+        },
+        {
+            "type": "java",
+            "name": "Kitchen Notes - Debug",
+            "request": "launch",
+            "mainClass": "com.kitchennotes.KitchenNotesApplication",
+            "projectName": "kitchen-notes-backend",
+            "args": [],
+            "vmArgs": [
+                "-Dspring.profiles.active=dev",
+                "-Dserver.port=8080",
+                "-Xmx512m",
+                "-Xms256m",
+                "-Dlogging.level.com.kitchennotes=DEBUG",
+                "-Dspring.jpa.show-sql=true"
+            ],
+            "env": {
+                "SPRING_PROFILES_ACTIVE": "dev",
+                "LOGGING_LEVEL_ROOT": "DEBUG"
+            },
+            "console": "internalConsole",
+            "internalConsoleOptions": "openOnSessionStart"
+        }
+    ]
+}

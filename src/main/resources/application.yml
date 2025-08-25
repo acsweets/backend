@@ -1,0 +1,24 @@
+spring:
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+
+# 通用配置
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when-authorized
+
+# 默认配置 (被 profile 覆盖)
+jwt:
+  secret: kitchenNotesSecretKey2024ForJWTTokenGenerationWithSufficientLength
+  expiration: 86400000 # 24 hours
+
+file:
+  upload-dir: ./uploads/images/
